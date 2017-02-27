@@ -2,9 +2,19 @@
 
 ---
 
+## Table of Contents ##
+ 1. Story
+ 2. [Game Environment](https://github.com/austinsellers/CSC4263-ART4240/wiki/Game-Environment)
+ 3. [Player Mechanics](https://github.com/austinsellers/CSC4263-ART4240/wiki/Player-Mechanics)
+ 4. Enemies
+ 5. [UI Elements](https://github.com/austinsellers/CSC4263-ART4240/wiki/UI-Elements)
+ 6. [Team Members](#team-members)
+
+---
+
 ### Team Members ###
- - Austin Sellers: Team Leader/Programmer
- - Aaron Dupont: Documentation/Programmer
- - Blake Allen: Level Designer/Programmer
- - Alexandre Knijn: Sound Designer/Programmer
- - Emilie Pitre: Artist/Character Designer
+ - ***Austin Sellers***: Team Leader/Programmer
+ - ***Aaron Dupont***: Documentation/Programmer
+ - ***Blake Allen***: Level Designer/Programmer
+ - ***Alexandre Knijn***: Sound Designer/Programmer
+ - ***Emilie Pitre***: Artist/Character Designer
