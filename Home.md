@@ -1,4 +1,4 @@
-**Odyssey** (Working Title) is a top down beat-em up game. You play as a dog named *Argos*, who has been accidentally left at the dog park by his owner *Odysseus*. You must face common dog fears by defeating waves of enemies while obediently awaiting your owner's return.
+**Odyssey** (Working Title) is a top down beat-em up game. You play as a dog named *Argos*, who has been accidentally left at the dog park by his owner *Odysseus*. You must face common dog fears by defeating waves of enemies while obediently searching for your owner.
 
 ---
 
