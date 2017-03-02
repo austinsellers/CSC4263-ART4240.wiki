@@ -21,7 +21,7 @@
  These elements will be displayed over the game environment while the user is playing the game.
 
 > #### Life Bar ####
-The life bar will show the player's current health status. When the player is hurt, a life will be lost and 0 lives results in a *Game Over* state.
+The life bar will show the player's current health status in the form of bones. When the player is hurt, a bone will be lost and 0 bones results in a *Game Over* state.
 
 > #### Experience Bar ####
 Player experience points will be displayed using an experience bar. The player can gain experience by defeating enemies. These points can be spent on upgrading abilities to make them more effective to allow the player to more easily progress through the waves.
