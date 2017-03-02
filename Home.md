@@ -8,7 +8,7 @@
  3. [Player Mechanics](https://github.com/austinsellers/CSC4263-ART4240/wiki/Player-Mechanics)
  4. Enemies
  5. [UI Elements](https://github.com/austinsellers/CSC4263-ART4240/wiki/UI-Elements)
- 6. Storyboards
+ 6. [Storyboards](https://github.com/austinsellers/CSC4263-ART4240/wiki/Storyboards)
  7. [Team Members](#team-members)
 
 ---
