@@ -1,4 +1,4 @@
-You are Argos brave dog friend of Odysseus the brave pizza delivery boy. 
+You are Argos the brave dog friend of Odysseus the brave pizza delivery boy. 
 One day while exploring the dog park you find yourself without Odysseus.
 Knowing that Odysseus would never leave you bravely wait in the dog park.
 But to survive until he finds you; You must fight off waves of malicous mailman, 
