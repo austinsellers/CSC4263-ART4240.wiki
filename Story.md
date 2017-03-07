@@ -10,6 +10,6 @@ carnivorous cats, and tenacious thunderstorms.
 
 Worse still the dreaded dog catcher has been seen in the dog park and is ready to catch whatever 
 
-he can. However with your bark and your bite you are confident you can defeat your enemies and be 
+he can. However with your bark and your bite you are confident you can defeat your enemies
 
-reunited with ***Odysseus***.
+ and be reunited with ***Odysseus***.
