@@ -4,7 +4,7 @@ One day while exploring the dog park you find yourself without your dear friend 
 <br /><br />
 Knowing that ***Odysseus*** would never leave you, you patiently wait in the dog park for your masters return.
 <br /><br />
-But to survive until he finds you, you must fight off waves of malicious mailman, carnivorous cats, and tenacious thunderstorms.
+But to survive until he finds you, you must fight off waves of malicious mailmen, carnivorous cats, and tenacious thunderstorms.
 <br /><br />
 Worse still, the dreaded dog catcher has been seen near the dog park and is ready to catch whatever he can. 
 <br /><br />
