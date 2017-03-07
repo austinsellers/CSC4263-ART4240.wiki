@@ -3,7 +3,7 @@
 ---
 
 ## Table of Contents ##
- 1. Story
+ 1. [Story](https://github.com/austinsellers/CSC4263-ART4240/wiki/Story)
  2. [Storyboards](https://github.com/austinsellers/CSC4263-ART4240/wiki/Storyboards)
  3. [Game Environment](https://github.com/austinsellers/CSC4263-ART4240/wiki/Game-Environment)
  4. [Player Mechanics](https://github.com/austinsellers/CSC4263-ART4240/wiki/Player-Mechanics)
