@@ -1,5 +1,3 @@
-### Story ###
-
 You are ***Argos*** the brave dog friend of ***Odysseus*** the brave pizza delivery boy. 
 
 One day while exploring the dog park you find yourself without ***Odysseus***.
